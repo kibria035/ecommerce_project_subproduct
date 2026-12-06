@@ -1,0 +1,4 @@
+npm create vite@latest ./ -- --template react //same folder in install vite and tailwind
+npm i react-router-dom,npm i swiper,npm i react-icons 
+npm WARN EBADENGINE   current: { node: 'v20.9.0', npm: '10.1.0' }
+
